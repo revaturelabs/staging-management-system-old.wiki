@@ -8,9 +8,9 @@ Create: *PUT*
 
 Retrieve *GET*
 
-Update *Post*
+Update *POST*
 
-Delete *Delete*
+Delete *DELETE*
 
 Create/Update:
 

@@ -17,7 +17,7 @@ Contents of a test file and method that tests attendance, before completion of t
         //or insert a method here that can navigate to the attendance calendar
     
         String[] inputNames = getTSEA_inputNames();  //inputs for the test case, possibly hard-coded or found in a properties file
-        LocalDate inputDates = getTSEA_inputDates(); //or even dynamic based on date of access
+        LocalDate[] inputDates = getTSEA_inputDates(); //or even dynamic based on date of access
         String[] outputs = getTSEA_Outputs(); //outputs for the test case, similar
     
     

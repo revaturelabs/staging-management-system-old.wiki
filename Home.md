@@ -13,13 +13,18 @@ Update *Post*
 Delete *Delete*
 
 Create/Update:
+
 Body: Object to be created/updated, eventService(obj,function(response))
+
 Retrieve/Delete: 
+
 Param: ID
 
 eventService Controller("me',function(eventService));
 
 DTO: POJO + AutoKey
+
 ResponseEntity<T>
+
 (T, HttpStatus)
 

@@ -24,5 +24,5 @@ eventService Controller("me',function(eventService));
 
 DTO: POJO + AutoKey
 
-ResponseEntity<T> (T, HttpStatus)
+"ResponseEntity<T> (T, HttpStatus)"
 

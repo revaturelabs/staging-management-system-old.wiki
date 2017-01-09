@@ -5,8 +5,11 @@
 Endpoint syntax: /api/v1/*objectType*
 
 Create: *PUT*
-Retreive *GET*
+
+Retrieve *GET*
+
 Update *Post*
+
 Delete *Delete*
 
 Create/Update:

@@ -42,5 +42,7 @@ Contents of a test file and method that tests attendance, before completion of t
 
 Everything besides the WebElement accessor methods should be possible to design ahead of time.  Input and output logic, test setup methods, and test cleanup methods should be created as completely as possible, in order to ensure that completion of the test methods can happen as quickly as possible, enabling TDD and immediate feedback to the front-end developers.
 
+## Back End and Integration Test Design ##
+
 Back-end tests can be designed using knowledge of the controllers and the ERD, and will be used as part of front-end unit tests when necessary.  Integration tests can be developed to perform regression testing after entire use cases have been implemented.
 
